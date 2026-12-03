@@ -14,10 +14,11 @@ Zero backend · Single-command UX · 100% open source (MIT)
 
 | Project | What It Does | Quick Start |
 | :--- | :--- | :--- |
-| **[⚖️ mcpweigh](https://github.com/mcpweigh/mcpweigh)** | Weigh every MCP server in tokens — before your agent burns 22% of its context on tool definitions alone. Supports Claude Code, Cursor, Codex & VS Code. | `npx @farryq/mcpweigh --demo` |
-| **[🎨 figforge](https://github.com/farryq/figforge)** | Turn messy experiment CSVs into Nature / NeurIPS / IEEE / ACL / CVPR-ready publication figures in one command — with standalone reproducible Python code. | `pip install git+https://github.com/farryq/figforge.git` |
-| **[⚡ slimharness](https://github.com/farryq/slimharness)** | Anti-context-snowball AI harness with a composable plugin registry: stateless one-shot + local verify + minimal-slice repair, cutting 90–99% of agent token bills. | `slimharness plugins list` |
-| **[👀 tabpeek](https://github.com/farryq/tabpeek)** | Peek inside any CSV, Parquet, SQLite, or JSONL file in your terminal in 1 second — powered by embedded DuckDB with PR-ready data diff. | `tabpeek demo` |
+| **[⚖️ mcpweigh](https://github.com/mcpweigh/mcpweigh)** | Weigh MCP servers in tokens + 1-command lazy-load meta-MCP proxy (`--install`) cutting agent context overhead by up to 99%. | `npx @farryq/mcpweigh --demo` |
+| **[⚡ slimharness](https://github.com/farryq/slimharness)** | Anti-context-snowball AI harness with **30 zero-conflict composable plugins** across Python, TypeScript, Go, DevOps & Research Rigor (`--dry-run` & `--resume`). | `slimharness plugins doctor` |
+| **[📏 ruleweigh](https://github.com/farryq/ruleweigh)** | Weigh & lint `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and `SKILL.md` — catch token bloat, broken file refs, contradictory rules & leaked secrets locally. | `npx @farryq/ruleweigh --demo` |
+| **[🎨 figforge](https://github.com/farryq/figforge)** | Turn messy experiment CSVs into Nature / NeurIPS / IEEE / Cell / Science / Dark-Slides figures in one command — with standalone reproducible `.fig.py`. | `pip install git+https://github.com/farryq/figforge.git` |
+| **[👀 tabpeek](https://github.com/farryq/tabpeek)** | Peek inside any CSV, Parquet, SQLite, or JSONL file in 1 second via embedded DuckDB — with standalone HTML reports, SQL/JSON schema inference & PR data diff. | `tabpeek demo` |
 
 ---
 
