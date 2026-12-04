@@ -16,7 +16,8 @@ Zero backend · Single-command UX · 100% open source (MIT)
 | :--- | :--- | :--- |
 | **[⚖️ mcpweigh](https://github.com/mcpweigh/mcpweigh)** | Weigh MCP servers in tokens + 1-command lazy-load meta-MCP proxy (`--install`) cutting agent context overhead by up to 99%. | `npx @farryq/mcpweigh --demo` |
 | **[⚡ slimharness](https://github.com/farryq/slimharness)** | Anti-context-snowball AI harness with **30 zero-conflict composable plugins** across Python, TypeScript, Go, DevOps & Research Rigor (`--dry-run` & `--resume`). | `slimharness plugins doctor` |
-| **[📏 ruleweigh](https://github.com/farryq/ruleweigh)** | Weigh & lint `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and `SKILL.md` — catch token bloat, broken file refs, contradictory rules & leaked secrets locally. | `npx @farryq/ruleweigh --demo` |
+| **[📏 ruleweigh](https://github.com/farryq/ruleweigh)** | Weigh, lint & auto-fix (`--fix`) `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and `SKILL.md` — catch token bloat, broken refs, contradictory rules & leaked secrets. | `npx @farryq/ruleweigh --demo` |
+| **[🔬 tokendiff](https://github.com/farryq/tokendiff)** | Weigh any `git diff` or PR in exact LLM tokens & USD — strip lockfile/dist/SVG noise with `--filter` to cut AI code review tokens by 80–95%. | `npx @farryq/tokendiff --demo` |
 | **[🎨 figforge](https://github.com/farryq/figforge)** | Turn messy experiment CSVs into Nature / NeurIPS / IEEE / Cell / Science / Dark-Slides figures in one command — with standalone reproducible `.fig.py`. | `pip install git+https://github.com/farryq/figforge.git` |
 | **[👀 tabpeek](https://github.com/farryq/tabpeek)** | Peek inside any CSV, Parquet, SQLite, or JSONL file in 1 second via embedded DuckDB — with standalone HTML reports, SQL/JSON schema inference & PR data diff. | `tabpeek demo` |
 
