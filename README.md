@@ -61,10 +61,10 @@ All tools run 100% locally in your browser (WebAssembly / JS) — zero server up
 
 | Suite | Tools | Live URL |
 | :--- | :--- | :--- |
-| **[📄 NoUploadPDF](https://nouploadpdf.pages.dev/)** | 82+ private PDF tools (merge, split, redact, Bates stamp, compress, visual diff) | [nouploadpdf.pages.dev](https://nouploadpdf.pages.dev/) |
-| **[🧹 SafeParse](https://safeparse.pages.dev/)** | 100+ AI PII/secret scrubbers & local JSON/CSV/YAML/SQL/JWT converters | [safeparse.pages.dev](https://safeparse.pages.dev/) |
-| **[🧾 1099Calc](https://1099calc.pages.dev/)** | 93+ 2025/2026 US 1099, self-employment, QBI & 50-state tax calculators | [1099calc.pages.dev](https://1099calc.pages.dev/) |
-| **[🏦 LoanPayoffCalc](https://loanpayoff.pages.dev/)** | 64+ US mortgage, extra-payment, debt snowball/avalanche & 401(k) calculators | [loanpayoff.pages.dev](https://loanpayoff.pages.dev/) |
-| **[🖼️ ListingPix](https://listingpix-app.pages.dev/)** | 68+ bulk photo resizers & EXIF scrubbers for Etsy, Poshmark, Airbnb & MLS | [listingpix-app.pages.dev](https://listingpix-app.pages.dev/) |
-| **[📋 LocalBizDocs](https://localbizdocs.pages.dev/)** | 60+ browser-local invoices, estimates, lien waivers & contractor templates | [localbizdocs.pages.dev](https://localbizdocs.pages.dev/) |
+| **[📄 NoUploadPDF](https://pdf.qufengyu.com/)** | 82+ private PDF tools (merge, split, redact, Bates stamp, compress, visual diff) | [pdf.qufengyu.com](https://pdf.qufengyu.com/) |
+| **[🧹 SafeParse](https://safeparse.qufengyu.com/)** | 100+ AI PII/secret scrubbers & local JSON/CSV/YAML/SQL/JWT converters | [safeparse.qufengyu.com](https://safeparse.qufengyu.com/) |
+| **[🧾 1099Calc](https://1099.qufengyu.com/)** | 93+ 2025/2026 US 1099, self-employment, QBI & 50-state tax calculators | [1099.qufengyu.com](https://1099.qufengyu.com/) |
+| **[🏦 LoanPayoffCalc](https://loan.qufengyu.com/)** | 64+ US mortgage, extra-payment, debt snowball/avalanche & 401(k) calculators | [loan.qufengyu.com](https://loan.qufengyu.com/) |
+| **[🖼️ ListingPix](https://pix.qufengyu.com/)** | 68+ bulk photo resizers & EXIF scrubbers for Etsy, Poshmark, Airbnb & MLS | [pix.qufengyu.com](https://pix.qufengyu.com/) |
+| **[📋 LocalBizDocs](https://docs.qufengyu.com/)** | 60+ browser-local invoices, estimates, lien waivers & contractor templates | [docs.qufengyu.com](https://docs.qufengyu.com/) |
 | **[🤖 Zero-Upload MCP Hub](https://github.com/farryq/zero-upload-tools-mcp)** | Open-source MCP server & `llms.txt` directory for AI agents | [farryq.github.io/zero-upload-tools-mcp](https://farryq.github.io/zero-upload-tools-mcp/) |
