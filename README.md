@@ -52,3 +52,19 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ### Sponsorship & Consulting
 - Interested in **AI coding team cost & security audits**, **custom lazy-loading MCP gateways**, or **automated lab figure pipelines**? Open a Discussion in [mcpweigh](https://github.com/mcpweigh/mcpweigh/discussions) or [slimharness](https://github.com/farryq/slimharness/discussions).
+
+---
+
+### 6 Zero-Upload Browser-Local Web Tool Suites (467+ Free Utilities)
+
+All tools run 100% locally in your browser (WebAssembly / JS) — zero server uploads, zero sign-up, zero paywalls:
+
+| Suite | Tools | Live URL |
+| :--- | :--- | :--- |
+| **[📄 NoUploadPDF](https://nouploadpdf.pages.dev/)** | 82+ private PDF tools (merge, split, redact, Bates stamp, compress, visual diff) | [nouploadpdf.pages.dev](https://nouploadpdf.pages.dev/) |
+| **[🧹 SafeParse](https://safeparse.pages.dev/)** | 100+ AI PII/secret scrubbers & local JSON/CSV/YAML/SQL/JWT converters | [safeparse.pages.dev](https://safeparse.pages.dev/) |
+| **[🧾 1099Calc](https://1099calc.pages.dev/)** | 93+ 2025/2026 US 1099, self-employment, QBI & 50-state tax calculators | [1099calc.pages.dev](https://1099calc.pages.dev/) |
+| **[🏦 LoanPayoffCalc](https://loanpayoff.pages.dev/)** | 64+ US mortgage, extra-payment, debt snowball/avalanche & 401(k) calculators | [loanpayoff.pages.dev](https://loanpayoff.pages.dev/) |
+| **[🖼️ ListingPix](https://listingpix-app.pages.dev/)** | 68+ bulk photo resizers & EXIF scrubbers for Etsy, Poshmark, Airbnb & MLS | [listingpix-app.pages.dev](https://listingpix-app.pages.dev/) |
+| **[📋 LocalBizDocs](https://localbizdocs.pages.dev/)** | 60+ browser-local invoices, estimates, lien waivers & contractor templates | [localbizdocs.pages.dev](https://localbizdocs.pages.dev/) |
+| **[🤖 Zero-Upload MCP Hub](https://github.com/farryq/zero-upload-tools-mcp)** | Open-source MCP server & `llms.txt` directory for AI agents | [farryq.github.io/zero-upload-tools-mcp](https://farryq.github.io/zero-upload-tools-mcp/) |
