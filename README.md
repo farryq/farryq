@@ -61,8 +61,9 @@ All tools run 100% locally in your browser (WebAssembly / JS) — zero server up
 
 | Suite | Tools | Live URL |
 | :--- | :--- | :--- |
-| **[📄 NoUploadPDF](https://pdf.qufengyu.com/)** | 82+ private PDF tools (merge, split, redact, Bates stamp, compress, visual diff) | [pdf.qufengyu.com](https://pdf.qufengyu.com/) |
-| **[🧹 SafeParse](https://safeparse.qufengyu.com/)** | 100+ AI PII/secret scrubbers & local JSON/CSV/YAML/SQL/JWT converters | [safeparse.qufengyu.com](https://safeparse.qufengyu.com/) |
+| **[🔗 GoLink](https://go.qufengyu.com/)** | Free URL shortener, instant QR codes & real-time country/device click analytics | [go.qufengyu.com](https://go.qufengyu.com/) |
+| **[📄 NoUploadPDF](https://pdf.qufengyu.com/)** | 82+ private PDF tools (merge, split, redact, Bates stamp, compress, visual diff) | [pdf.qufengyu.com](https://pdf.qufengyu.com/) · [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/igodimfmilkbnlobhcjbmaemdipelkfc) |
+| **[🧹 SafeParse](https://safeparse.qufengyu.com/)** | 100+ AI PII/secret scrubbers & local JSON/CSV/YAML/SQL/JWT converters | [safeparse.qufengyu.com](https://safeparse.qufengyu.com/) · [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/bfnlgppcecohiedokmabmhehfnmiiocm) |
 | **[🧾 1099Calc](https://1099.qufengyu.com/)** | 93+ 2025/2026 US 1099, self-employment, QBI & 50-state tax calculators | [1099.qufengyu.com](https://1099.qufengyu.com/) |
 | **[🏦 LoanPayoffCalc](https://loan.qufengyu.com/)** | 64+ US mortgage, extra-payment, debt snowball/avalanche & 401(k) calculators | [loan.qufengyu.com](https://loan.qufengyu.com/) |
 | **[🖼️ ListingPix](https://pix.qufengyu.com/)** | 68+ bulk photo resizers & EXIF scrubbers for Etsy, Poshmark, Airbnb & MLS | [pix.qufengyu.com](https://pix.qufengyu.com/) |
