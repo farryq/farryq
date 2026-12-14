@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 23 Open-Source Developer & Research CLIs
+### 25 Open-Source Developer & Research CLIs
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -38,6 +38,8 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[⏰ cronguard](https://github.com/farryq/cronguard)** | Zero-dependency Cron & Kubernetes `CronJob` static auditor — impossible dates (`Feb 31`), every-minute storms, midnight stampedes, DOM+DOW traps & SARIF 2.1.0. | `npx @farryq/cronguard --demo` |
 | **[🔍 regexguard](https://github.com/farryq/regexguard)** | Zero-dependency ReDoS (catastrophic backtracking) & regex security auditor across 7 languages — nested quantifiers, overlapping alternations, dynamic `RegExp` & SARIF 2.1.0. | `npx @farryq/regexguard --demo` |
 | **[🚦 corslint](https://github.com/farryq/corslint)** | Zero-dependency CORS, CSP & HTTP Security Headers static auditor — wildcard+credentials, Origin reflection, `unsafe-inline`/`unsafe-eval` CSP, weak cookies & SARIF 2.1.0. | `npx @farryq/corslint --demo` |
+| **[🔑 jwtlint](https://github.com/farryq/jwtlint)** | Zero-dependency JWT security & misconfiguration auditor — `alg: "none"`, `jwt.decode()` without verify, weak secrets, algorithm confusion, raw `--token` audit & SARIF 2.1.0. | `npx @farryq/jwtlint --demo` |
+| **[🕸️ graphlint](https://github.com/farryq/graphlint)** | Zero-dependency GraphQL schema (`.graphql`/`.gql`) & server security auditor — unbounded list DoS, circular self-refs, exposed secret fields, prod introspection & SARIF 2.1.0. | `npx @farryq/graphlint --demo` |
 
 #### AI Harness & Scientific Research Suite (Python & TypeScript)
 | Project | What It Does | Quick Start |
