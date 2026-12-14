@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 35 Open-Source Developer & Research CLIs
+### 40 Open-Source Developer & Research CLIs
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -50,6 +50,11 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[📦 depshield](https://github.com/farryq/depshield)** | Zero-dependency `package.json` supply-chain auditor — `*`/`latest` ranges, non-registry tarball URLs, suspicious `postinstall` scripts & typosquats. | `npx @farryq/depshield --demo` |
 | **[🪵 logscrub](https://github.com/farryq/logscrub)** | Zero-dependency application logging PII/secret-leak auditor across 7 languages — catches logged tokens, passwords, `req.body`, `process.env` & PCI/PII. | `npx @farryq/logscrub --demo` |
 | **[🪣 s3guard](https://github.com/farryq/s3guard)** | Zero-dependency AWS S3 / GCS / R2 SDK & bucket policy auditor — `public-read` ACLs, `Principal: "*"`, >24h presigned URLs, wildcard CORS & HTTP endpoints. | `npx @farryq/s3guard --demo` |
+| **[🛰️ ssrfguard](https://github.com/farryq/ssrfguard)** | Zero-dependency SSRF static auditor across 6 languages — user-controlled `fetch`/`axios`/`requests` URLs, cloud IMDS `169.254.169.254`, `file://` schemes & open redirects. | `npx @farryq/ssrfguard --demo` |
+| **[♿ a11ylint](https://github.com/farryq/a11ylint)** | Zero-dependency HTML/JSX/TSX/Vue Accessibility (WCAG) static auditor — missing `img alt`, clickable `<div>`, missing `<html lang>`, positive `tabIndex` & `target="_blank"`. | `npx @farryq/a11ylint --demo` |
+| **[🌍 i18nlint](https://github.com/farryq/i18nlint)** | Zero-dependency i18n locale JSON (`en.json`/`zh.json`) parity auditor — missing keys, orphan keys, empty strings, mismatched `{{vars}}` & `TODO` placeholders. | `npx @farryq/i18nlint --demo` |
+| **[🟥 redisguard](https://github.com/farryq/redisguard)** | Zero-dependency Redis (`redis.conf` & client) security auditor — `protected-mode no`, `bind 0.0.0.0`, missing auth, blocking `KEYS *`, `FLUSHALL` & `redis://` URLs. | `npx @farryq/redisguard --demo` |
+| **[🌿 gitguard](https://github.com/farryq/gitguard)** | Zero-dependency Git repository hygiene & `.gitignore` security auditor — missing `.env`/`*.pem` ignores, committed secrets, `sslVerify=false` & missing `LICENSE`. | `npx @farryq/gitguard --demo` |
 
 #### AI Harness & Scientific Research Suite (Python & TypeScript)
 | Project | What It Does | Quick Start |
