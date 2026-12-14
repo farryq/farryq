@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 20 Open-Source Developer & Research CLIs
+### 23 Open-Source Developer & Research CLIs
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -34,7 +34,10 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🗄️ migdiff](https://github.com/farryq/migdiff)** | Zero-dependency SQL migration zero-downtime linter (12 rules, Postgres/MySQL/SQLite) — table locks, volatile defaults, SARIF 2.1.0 & baseline diffing. | `npx @farryq/migdiff --demo` |
 | **[⚙️ ghalint](https://github.com/farryq/ghalint)** | Zero-dependency GitHub Actions workflow security auditor (12 rules) — pwn-requests, script/env injection, unpinned actions, SARIF 2.1.0 & baseline diffing. | `npx @farryq/ghalint --demo` |
 | **[☸️ k8slint](https://github.com/farryq/k8slint)** | Zero-dependency Kubernetes YAML security & RBAC auditor (12 rules) — privileged, wildcard RBAC, dangerous caps, limits/probes, SARIF 2.1.0 & baseline diffing. | `npx @farryq/k8slint --demo` |
-| **[☁️ iacguard](https://github.com/farryq/iacguard)** | Zero-dependency Terraform (`.tf`) cloud security auditor (10 rules) — public S3, `0.0.0.0/0` CIDR, public RDS, IMDSv1, wildcard IAM, SARIF 2.1.0 & baseline diffing. | `npx @farryq/iacguard --demo` |
+| **[☁️ iacguard](https://github.com/farryq/iacguard)** | Zero-dependency Terraform (`.tf`) multi-cloud security auditor (20 rules) — public S3, `0.0.0.0/0` CIDR, public RDS, IMDSv1, wildcard IAM, SARIF 2.1.0 & baseline diffing. | `npx @farryq/iacguard --demo` |
+| **[⏰ cronguard](https://github.com/farryq/cronguard)** | Zero-dependency Cron & Kubernetes `CronJob` static auditor — impossible dates (`Feb 31`), every-minute storms, midnight stampedes, DOM+DOW traps & SARIF 2.1.0. | `npx @farryq/cronguard --demo` |
+| **[🔍 regexguard](https://github.com/farryq/regexguard)** | Zero-dependency ReDoS (catastrophic backtracking) & regex security auditor across 7 languages — nested quantifiers, overlapping alternations, dynamic `RegExp` & SARIF 2.1.0. | `npx @farryq/regexguard --demo` |
+| **[🚦 corslint](https://github.com/farryq/corslint)** | Zero-dependency CORS, CSP & HTTP Security Headers static auditor — wildcard+credentials, Origin reflection, `unsafe-inline`/`unsafe-eval` CSP, weak cookies & SARIF 2.1.0. | `npx @farryq/corslint --demo` |
 
 #### AI Harness & Scientific Research Suite (Python & TypeScript)
 | Project | What It Does | Quick Start |
