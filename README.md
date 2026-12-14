@@ -10,7 +10,14 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 40 Open-Source Developer & Research CLIs
+### 41 Open-Source Developer & Research CLIs
+
+> **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
+
+#### Flagship Unified Entry Point (`npm` / TypeScript)
+| Project | What It Does | Quick Start |
+| :--- | :--- | :--- |
+| **[🛡️ repoguard](https://github.com/farryq/repoguard)** | 1-command full-stack repository security, DevSecOps & FinOps auditor (0–100 Grade A–F, SARIF 2.1.0, `--staged`, `action.yml`) — unified entry point to the `@farryq/*` suite. | `npx @farryq/repoguard --demo` |
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
