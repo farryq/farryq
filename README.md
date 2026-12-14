@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 30 Open-Source Developer & Research CLIs
+### 35 Open-Source Developer & Research CLIs
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -45,6 +45,11 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🔒 ssllint](https://github.com/farryq/ssllint)** | Zero-dependency TLS/SSL & certificate security auditor — `rejectUnauthorized: false`, Python `verify=False`, Go `InsecureSkipVerify`, legacy TLSv1/1.1, `curl -k` & SARIF 2.1.0. | `npx @farryq/ssllint --demo` |
 | **[⎈ helmlint](https://github.com/farryq/helmlint)** | Zero-dependency Helm Chart (`Chart.yaml`, `values.yaml`, `templates/`) security auditor — `:latest` tags, plaintext secrets, deprecated K8s APIs, unquoted templates & SARIF 2.1.0. | `npx @farryq/helmlint --demo` |
 | **[💉 sqllint](https://github.com/farryq/sqllint)** | Zero-dependency SQL Injection & Dangerous Query auditor across 7 languages — template/concat SQLi, `DELETE`/`UPDATE` without `WHERE`, dynamic `ORDER BY` & SARIF 2.1.0. | `npx @farryq/sqllint --demo` |
+| **[🌐 nginxguard](https://github.com/farryq/nginxguard)** | Zero-dependency Nginx (`nginx.conf`) security auditor — off-by-slash `alias` traversal, `proxy_pass` SSRF, `autoindex`, weak TLS & missing headers. | `npx @farryq/nginxguard --demo` |
+| **[💰 ciquotaguard](https://github.com/farryq/ciquotaguard)** | Zero-dependency GitHub Actions FinOps & timeout auditor — missing `timeout-minutes`, 10× macOS runner waste, missing `concurrency` cancel & cache gaps. | `npx @farryq/ciquotaguard --demo` |
+| **[📦 depshield](https://github.com/farryq/depshield)** | Zero-dependency `package.json` supply-chain auditor — `*`/`latest` ranges, non-registry tarball URLs, suspicious `postinstall` scripts & typosquats. | `npx @farryq/depshield --demo` |
+| **[🪵 logscrub](https://github.com/farryq/logscrub)** | Zero-dependency application logging PII/secret-leak auditor across 7 languages — catches logged tokens, passwords, `req.body`, `process.env` & PCI/PII. | `npx @farryq/logscrub --demo` |
+| **[🪣 s3guard](https://github.com/farryq/s3guard)** | Zero-dependency AWS S3 / GCS / R2 SDK & bucket policy auditor — `public-read` ACLs, `Principal: "*"`, >24h presigned URLs, wildcard CORS & HTTP endpoints. | `npx @farryq/s3guard --demo` |
 
 #### AI Harness & Scientific Research Suite (Python & TypeScript)
 | Project | What It Does | Quick Start |
