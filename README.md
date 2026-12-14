@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 25 Open-Source Developer & Research CLIs
+### 30 Open-Source Developer & Research CLIs
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -40,6 +40,11 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🚦 corslint](https://github.com/farryq/corslint)** | Zero-dependency CORS, CSP & HTTP Security Headers static auditor — wildcard+credentials, Origin reflection, `unsafe-inline`/`unsafe-eval` CSP, weak cookies & SARIF 2.1.0. | `npx @farryq/corslint --demo` |
 | **[🔑 jwtlint](https://github.com/farryq/jwtlint)** | Zero-dependency JWT security & misconfiguration auditor — `alg: "none"`, `jwt.decode()` without verify, weak secrets, algorithm confusion, raw `--token` audit & SARIF 2.1.0. | `npx @farryq/jwtlint --demo` |
 | **[🕸️ graphlint](https://github.com/farryq/graphlint)** | Zero-dependency GraphQL schema (`.graphql`/`.gql`) & server security auditor — unbounded list DoS, circular self-refs, exposed secret fields, prod introspection & SARIF 2.1.0. | `npx @farryq/graphlint --demo` |
+| **[🪝 webhooklint](https://github.com/farryq/webhooklint)** | Zero-dependency Webhook handler & HMAC signature security auditor — missing signature verify, non-timing-safe `===`, replay checks, `whsec_` leaks & SARIF 2.1.0. | `npx @farryq/webhooklint --demo` |
+| **[⏱️ ratelint](https://github.com/farryq/ratelint)** | Zero-dependency API Rate-Limit & Brute-Force Protection auditor — unprotected `/login` & LLM `/chat` routes, `skipFailedRequests`, missing `trust proxy` & SARIF 2.1.0. | `npx @farryq/ratelint --demo` |
+| **[🔒 ssllint](https://github.com/farryq/ssllint)** | Zero-dependency TLS/SSL & certificate security auditor — `rejectUnauthorized: false`, Python `verify=False`, Go `InsecureSkipVerify`, legacy TLSv1/1.1, `curl -k` & SARIF 2.1.0. | `npx @farryq/ssllint --demo` |
+| **[⎈ helmlint](https://github.com/farryq/helmlint)** | Zero-dependency Helm Chart (`Chart.yaml`, `values.yaml`, `templates/`) security auditor — `:latest` tags, plaintext secrets, deprecated K8s APIs, unquoted templates & SARIF 2.1.0. | `npx @farryq/helmlint --demo` |
+| **[💉 sqllint](https://github.com/farryq/sqllint)** | Zero-dependency SQL Injection & Dangerous Query auditor across 7 languages — template/concat SQLi, `DELETE`/`UPDATE` without `WHERE`, dynamic `ORDER BY` & SARIF 2.1.0. | `npx @farryq/sqllint --demo` |
 
 #### AI Harness & Scientific Research Suite (Python & TypeScript)
 | Project | What It Does | Quick Start |
