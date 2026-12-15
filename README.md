@@ -96,3 +96,8 @@ All tools run 100% locally in your browser (WebAssembly / JS) — zero server up
 | **[🖼️ ListingPix](https://pix.qufengyu.com/)** | 68+ bulk photo resizers & EXIF scrubbers for Etsy, Poshmark, Airbnb & MLS | [pix.qufengyu.com](https://pix.qufengyu.com/) |
 | **[📋 LocalBizDocs](https://docs.qufengyu.com/)** | 60+ browser-local invoices, estimates, lien waivers & contractor templates | [docs.qufengyu.com](https://docs.qufengyu.com/) |
 | **[🤖 Zero-Upload MCP Hub](https://github.com/farryq/zero-upload-tools-mcp)** | Open-source MCP server & `llms.txt` directory for AI agents | [farryq.github.io/zero-upload-tools-mcp](https://farryq.github.io/zero-upload-tools-mcp/) |
+
+---
+
+### ⚡ Support / 爱发电赞助主页
+- **爱发电（AI Skills 效率工坊）**：[https://afdian.com/a/aiskillsstudio](https://afdian.com/a/aiskillsstudio)
