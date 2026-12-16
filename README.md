@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 45 Open-Source Developer & Research CLIs
+### 46 Open-Source Developer & Research CLIs
 
 > **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
 
@@ -21,7 +21,8 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🔥 agenttrace](https://github.com/farryq/agenttrace)** | Local AI agent execution trace & tool-call debugger — `--latest` Claude Code/Codex discovery, `--diff` comparison, infinite-loop/cliff detection, SARIF 2.1.0 & interactive HTML flamegraphs. | `npx @farryq/agenttrace --demo` |
 | **[📦 ctxpack](https://github.com/farryq/ctxpack)** | Smart token-budget repository context packer — import-graph centrality, `.gitignore`, `--entry` closure, `--signatures` skeleton mode, `--model` presets & `--copy` clipboard pipe. | `npx @farryq/ctxpack . --signatures --format summary` |
 | **[⚡ mcpbench](https://github.com/farryq/mcpbench)** | Local stdio MCP server benchmark, P50/P95/P99 latency profiler, `tools/call` & concurrency burst stress tester, schema validator & HTML report. | `npx @farryq/mcpbench --demo` |
-| **[🎭 llmmock](https://github.com/farryq/llmmock)** | Zero-dependency local OpenAI & Anthropic API mock server for CI — real SSE streaming, `tool_calls`/`tool_use`, HTTP 429/503 chaos fault injection & request inspector. | `npx @farryq/llmmock --port 4141` |
+| **[🎭 llmmock](https://github.com/farryq/llmmock)** | Zero-dependency local OpenAI (`/v1/chat/completions`, `/v1/responses`) & Anthropic (`/v1/messages`) mock server for CI — real SSE streaming, `tool_calls`, 429 chaos & cassette replay. | `npx @farryq/llmmock --port 4141` |
+| **[🔎 ragcheck](https://github.com/farryq/ragcheck)** | Zero-dependency local RAG chunking, BM25 Recall@K/MRR retrieval quality & citation faithfulness auditor — catch broken code-fence splits, near-duplicates & fabricated citations in CI. | `npx @farryq/ragcheck --demo` |
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
