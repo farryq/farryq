@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 43 Open-Source Developer & Research CLIs
+### 44 Open-Source Developer & Research CLIs
 
 > **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
 
@@ -18,8 +18,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | Project | What It Does | Quick Start |
 | :--- | :--- | :--- |
 | **[🛡️ repoguard](https://github.com/farryq/repoguard)** | 1-command full-stack repository security, DevSecOps & FinOps auditor (30 rules, 0–100 Grade A–F, `--init-ci`, `--init-hook`, SARIF 2.1.0). | `npx @farryq/repoguard --demo` |
-| **[🔥 agenttrace](https://github.com/farryq/agenttrace)** | Local AI agent execution trace & tool-call debugger — parse Claude Code/Codex/MCP JSONL trajectories, catch infinite tool loops, retry storms & context cliffs + interactive HTML flamegraphs. | `npx @farryq/agenttrace --demo` |
-| **[📦 ctxpack](https://github.com/farryq/ctxpack)** | Smart token-budget repository context packer for Claude, GPT & DeepSeek — import-graph centrality ranking, `--entry` dependency closure & `--signatures` skeleton mode (cuts tokens 60–80%). | `npx @farryq/ctxpack . --signatures --format summary` |
+| **[🔥 agenttrace](https://github.com/farryq/agenttrace)** | Local AI agent execution trace & tool-call debugger — `--latest` Claude Code/Codex discovery, `--diff` comparison, infinite-loop/cliff detection, SARIF 2.1.0 & interactive HTML flamegraphs. | `npx @farryq/agenttrace --demo` |
+| **[📦 ctxpack](https://github.com/farryq/ctxpack)** | Smart token-budget repository context packer — import-graph centrality, `.gitignore`, `--entry` closure, `--signatures` skeleton mode, `--model` presets & `--copy` clipboard pipe. | `npx @farryq/ctxpack . --signatures --format summary` |
+| **[⚡ mcpbench](https://github.com/farryq/mcpbench)** | Local stdio MCP server benchmark, P50/P95/P99 latency profiler, JSON-Schema validator & malformed-input fuzzer over real JSON-RPC 2.0. | `npx @farryq/mcpbench --demo` |
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
