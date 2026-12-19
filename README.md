@@ -10,13 +10,14 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 50 Open-Source Developer & Research CLIs
+### 51 Open-Source Developer & Research CLIs
 
 > **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
 | :--- | :--- | :--- |
+| **[🛡️ agentguard](https://github.com/farryq/agentguard)** | 1-command AI Agent repo auditor & CI gatekeeper — scans MCP configs, `CLAUDE.md`/`AGENTS.md`/`SKILL.md`, prompts, tool schemas & eval coverage (0–100 Grade A–F, SARIF 2.1.0, `--init-ci`). | `npx @farryq/agentguard --demo` |
 | **[🛡️ repoguard](https://github.com/farryq/repoguard)** | 1-command full-stack repository security, DevSecOps & FinOps auditor (30 rules, 0–100 Grade A–F, `--init-ci`, `--init-hook`, SARIF 2.1.0). | `npx @farryq/repoguard --demo` |
 | **[🔥 agenttrace](https://github.com/farryq/agenttrace)** | Local AI agent execution trace & tool-call debugger — `--latest` Claude Code/Codex discovery, `--diff` comparison, infinite-loop/cliff detection, SARIF 2.1.0 & interactive HTML flamegraphs. | `npx @farryq/agenttrace --demo` |
 | **[📦 ctxpack](https://github.com/farryq/ctxpack)** | Smart token-budget repository context packer — import-graph centrality, `.gitignore`, `--entry` closure, `--signatures` skeleton mode, `--model` presets & `--copy` clipboard pipe. | `npx @farryq/ctxpack . --signatures --format summary` |
@@ -26,7 +27,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🧬 schemaforge](https://github.com/farryq/schemaforge)** | Zero-dependency JSON Schema strict-mode linter, auto-fixer (OpenAI/Anthropic/Gemini), breaking-change `diff`, TypeScript `from-ts` extractor & MCP/LLM tool converter. | `npx @farryq/schemaforge --demo` |
 | **[🧱 mcpproxy](https://github.com/farryq/mcpproxy)** | Zero-dependency local MCP stdio transparent proxy, JSON-RPC latency/audit recorder, security firewall (`rm -rf`/`.env`/IMDS), per-tool `--rate-limit`, `--redact-response` & HTML report. | `npx @farryq/mcpproxy --demo` |
 | **[🧪 evalsynth](https://github.com/farryq/evalsynth)** | Zero-dependency local AI Agent & RAG eval dataset synthesizer (`from-md`), seeded adversarial mutator (typo/negation/prompt-injection/distractor), `--dedupe` & Promptfoo/OpenAI Evals exporters. | `npx @farryq/evalsynth --demo` |
-| **[⚡ promptcache](https://github.com/farryq/promptcache)** | Zero-dependency LLM Prompt Caching prefix-breakpoint auditor, wasted-spend calculator & Anthropic `cache_control` auto-optimizer (catches timestamps, UUIDs & shuffled tools). | `npx @farryq/promptcache --demo` |
+| **[⚡ promptcache](https://github.com/farryq/promptcache)** | Zero-dependency LLM Prompt Caching prefix-breakpoint auditor, OpenAI/Anthropic normalizer, wasted-spend calculator, HTML waterfall report & `cache_control` auto-optimizer. | `npx @farryq/promptcache --demo` |
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
