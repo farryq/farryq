@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 47 Open-Source Developer & Research CLIs
+### 48 Open-Source Developer & Research CLIs
 
 > **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
 
@@ -23,7 +23,8 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[⚡ mcpbench](https://github.com/farryq/mcpbench)** | Local stdio MCP server benchmark, P50/P95/P99 latency profiler, `tools/call` & concurrency burst stress tester, schema validator & HTML report. | `npx @farryq/mcpbench --demo` |
 | **[🎭 llmmock](https://github.com/farryq/llmmock)** | Zero-dependency local OpenAI (`/v1/chat/completions`, `/v1/responses`) & Anthropic (`/v1/messages`) mock server for CI — real SSE streaming, `tool_calls`, 429 chaos & cassette replay. | `npx @farryq/llmmock --port 4141` |
 | **[🔎 ragcheck](https://github.com/farryq/ragcheck)** | Zero-dependency local RAG chunking, Markdown-aware `rechunk`, BM25 Recall@K/MRR retrieval evaluator, citation verifier & dark-mode HTML report. | `npx @farryq/ragcheck --demo` |
-| **[🧬 schemaforge](https://github.com/farryq/schemaforge)** | Zero-dependency JSON Schema strict-mode linter, auto-fixer (OpenAI Structured Outputs, Anthropic, Gemini) & MCP/LLM tool converter + sample generator. | `npx @farryq/schemaforge --demo` |
+| **[🧬 schemaforge](https://github.com/farryq/schemaforge)** | Zero-dependency JSON Schema strict-mode linter, auto-fixer (OpenAI/Anthropic/Gemini), breaking-change `diff`, TypeScript `from-ts` extractor & MCP/LLM tool converter. | `npx @farryq/schemaforge --demo` |
+| **[🧱 mcpproxy](https://github.com/farryq/mcpproxy)** | Zero-dependency local MCP stdio transparent proxy, JSON-RPC latency/audit recorder & security firewall (`rm -rf`/`.env`/IMDS blocking, `--hide-denied` & `inspect`). | `npx @farryq/mcpproxy --demo` |
 
 #### AI Context, Prompts & Cost Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
