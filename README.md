@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 58 Open-Source Developer & Research CLIs
+### 60 Open-Source Developer & Research CLIs
 
 > **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
 
@@ -24,7 +24,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🩺 agentprobe](https://github.com/farryq/agentprobe)** | Zero-dependency LLM & AI Agent HTTP endpoint smoke-tester, P50/P95 SLA latency profiler, `--matrix` runner, `--markdown` report & contract validator (OpenAI, Anthropic, Ollama). | `npx @farryq/agentprobe --demo` |
 | **[🔬 toolaudit](https://github.com/farryq/toolaudit)** | Zero-dependency static security analyzer for AI Agent tool handlers & MCP servers (9 rules: shell exec, `eval`, path traversal, SSRF, deserialization, SQLi, SARIF 2.1.0, `--markdown`, `--init-ci`). | `npx @farryq/toolaudit --demo` |
 | **[🧩 skilllint](https://github.com/farryq/skilllint)** | Zero-dependency validator, `init` scaffolder, token profiler & security linter for `SKILL.md` packages (frontmatter, broken refs, secrets, prompt injection, `--markdown`, SARIF 2.1.0). | `npx @farryq/skilllint --demo` |
-| **[⚖️ modeldiff](https://github.com/farryq/modeldiff)** | Zero-dependency LLM model upgrade & output regression comparator — diff baseline vs candidate JSONL runs for pass-rate, JSON validity, P50/P95 latency, token & USD cost deltas. | `npx @farryq/modeldiff --demo` |
+| **[⚖️ modeldiff](https://github.com/farryq/modeldiff)** | Zero-dependency LLM model upgrade & output regression comparator — pass-rate, JSON validity, P50/P95 latency, token/cost deltas, `--max-cost-delta-pct` & dark-mode HTML dashboard. | `npx @farryq/modeldiff --demo` |
+| **[✂️ tokentrim](https://github.com/farryq/tokentrim)** | Zero-dependency LLM context & log trimmer — collapses duplicate log lines, truncates verbose stack traces, strips HTML boilerplate & enforces `--max-tokens` budgets. | `npx @farryq/tokentrim --demo` |
+| **[🧾 promptdiff](https://github.com/farryq/promptdiff)** | Zero-dependency semantic prompt template diff & variable-contract checker — catches added/removed `{{vars}}`, dropped safety guardrails, cache-prefix reuse % & token deltas. | `npx @farryq/promptdiff --demo` |
 | **[🛡️ repoguard](https://github.com/farryq/repoguard)** | 1-command full-stack repository security, DevSecOps & FinOps auditor (30 rules, 0–100 Grade A–F, `--init-ci`, `--init-hook`, SARIF 2.1.0). | `npx @farryq/repoguard --demo` |
 | **[🔥 agenttrace](https://github.com/farryq/agenttrace)** | Local AI agent execution trace & tool-call debugger — `--latest` Claude Code/Codex discovery, `--diff` comparison, infinite-loop/cliff detection, SARIF 2.1.0 & interactive HTML flamegraphs. | `npx @farryq/agenttrace --demo` |
 | **[📦 ctxpack](https://github.com/farryq/ctxpack)** | Smart token-budget repository context packer — import-graph centrality, `.gitignore`, `--entry` closure, `--signatures` skeleton mode, `--model` presets & `--copy` clipboard pipe. | `npx @farryq/ctxpack . --signatures --format summary` |
