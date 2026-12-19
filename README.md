@@ -10,14 +10,15 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 51 Open-Source Developer & Research CLIs
+### 52 Open-Source Developer & Research CLIs
 
 > **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
 | :--- | :--- | :--- |
-| **[🛡️ agentguard](https://github.com/farryq/agentguard)** | 1-command AI Agent repo auditor & CI gatekeeper — scans MCP configs, `CLAUDE.md`/`AGENTS.md`/`SKILL.md`, prompts, tool schemas & eval coverage (0–100 Grade A–F, SARIF 2.1.0, `--init-ci`). | `npx @farryq/agentguard --demo` |
+| **[🛡️ agentguard](https://github.com/farryq/agentguard)** | 1-command AI Agent repo auditor & CI gatekeeper — scans MCP configs, `CLAUDE.md`/`AGENTS.md`/`SKILL.md`, prompts, tool schemas & eval coverage (0–100 Grade A–F, SARIF 2.1.0, `.agentguardignore`, `--init-ci`, `--init-hook` & HTML dashboard). | `npx @farryq/agentguard --demo` |
+| **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas for token delta, prefix-cache reuse %, MCP diffs & USD impact/10k turns. | `npx @farryq/contextdiff --demo` |
 | **[🛡️ repoguard](https://github.com/farryq/repoguard)** | 1-command full-stack repository security, DevSecOps & FinOps auditor (30 rules, 0–100 Grade A–F, `--init-ci`, `--init-hook`, SARIF 2.1.0). | `npx @farryq/repoguard --demo` |
 | **[🔥 agenttrace](https://github.com/farryq/agenttrace)** | Local AI agent execution trace & tool-call debugger — `--latest` Claude Code/Codex discovery, `--diff` comparison, infinite-loop/cliff detection, SARIF 2.1.0 & interactive HTML flamegraphs. | `npx @farryq/agenttrace --demo` |
 | **[📦 ctxpack](https://github.com/farryq/ctxpack)** | Smart token-budget repository context packer — import-graph centrality, `.gitignore`, `--entry` closure, `--signatures` skeleton mode, `--model` presets & `--copy` clipboard pipe. | `npx @farryq/ctxpack . --signatures --format summary` |
