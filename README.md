@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 61 Open-Source Developer & Research CLIs
+### 63 Open-Source Developer & Research CLIs
 
 > **Start with one command**: `npx @farryq/repoguard .` — auto-detects your stack (Docker, Terraform, K8s, GitHub Actions, `package.json`, SQL, JWT, SSRF, TLS, Logs), scores your repo 0–100, and recommends targeted `@farryq/*` deep-dive CLIs.
 
@@ -27,7 +27,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[⚖️ modeldiff](https://github.com/farryq/modeldiff)** | Zero-dependency LLM model upgrade & output regression comparator — pass-rate, JSON validity, P50/P95 latency, token/cost deltas, `--max-cost-delta-pct` & dark-mode HTML dashboard. | `npx @farryq/modeldiff --demo` |
 | **[✂️ tokentrim](https://github.com/farryq/tokentrim)** | Zero-dependency LLM context & log trimmer — collapses duplicate logs, truncates stack traces, strips HTML, minifies JSON & enforces `--max-tokens` budgets. | `npx @farryq/tokentrim --demo` |
 | **[🧾 promptdiff](https://github.com/farryq/promptdiff)** | Zero-dependency semantic prompt template diff & variable-contract checker — `--git` ref diff, `{{vars}}`, dropped guardrails, cache-prefix reuse % & HTML report. | `npx @farryq/promptdiff --demo` |
-| **[🩹 jsonmend](https://github.com/farryq/jsonmend)** | Zero-dependency LLM JSON repair CLI & library — strips code fences/prose/comments, fixes single quotes, unquoted keys, Python literals, trailing commas & truncated brackets. | `npx @farryq/jsonmend --demo` |
+| **[🩹 jsonmend](https://github.com/farryq/jsonmend)** | Zero-dependency LLM JSON & JSONL repair CLI & library — strips fences/prose/comments, fixes quotes, unquoted keys, Python literals, trailing commas, truncation & `--check`. | `npx @farryq/jsonmend --demo` |
+| **[🛡️ toolcallguard](https://github.com/farryq/toolcallguard)** | Zero-dependency runtime validator & safety gate for LLM tool calls (OpenAI `tool_calls`, Anthropic `tool_use`, MCP `tools/call`) with self-correction hints. | `npx @farryq/toolcallguard --demo` |
+| **[🏆 agentbench](https://github.com/farryq/agentbench)** | Zero-dependency local AI Agent & LLM benchmark leaderboard aggregator — ranks models by composite score (quality, P95 latency, cost-per-pass) in terminal/Markdown. | `npx @farryq/agentbench --demo` |
 | **[🛡️ repoguard](https://github.com/farryq/repoguard)** | 1-command full-stack repository security, DevSecOps & FinOps auditor (30 rules, 0–100 Grade A–F, `--init-ci`, `--init-hook`, SARIF 2.1.0). | `npx @farryq/repoguard --demo` |
 | **[🔥 agenttrace](https://github.com/farryq/agenttrace)** | Local AI agent execution trace & tool-call debugger — `--latest` Claude Code/Codex discovery, `--diff` comparison, infinite-loop/cliff detection, SARIF 2.1.0 & interactive HTML flamegraphs. | `npx @farryq/agenttrace --demo` |
 | **[📦 ctxpack](https://github.com/farryq/ctxpack)** | Smart token-budget repository context packer — import-graph centrality, `.gitignore`, `--entry` closure, `--signatures` skeleton mode, `--model` presets & `--copy` clipboard pipe. | `npx @farryq/ctxpack . --signatures --format summary` |
