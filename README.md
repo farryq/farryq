@@ -12,7 +12,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ### 83 Open-Source Developer & Research CLIs
 
-> **40,200+ monthly npm downloads · 80 `@farryq/*` npm packages · 41 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
+> **40,200+ monthly npm downloads · 80 `@farryq/*` npm packages · 42 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -22,7 +22,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🛠️ mcpgen](https://github.com/farryq/mcpgen)** | Zero-dependency OpenAPI 3.x JSON → MCP tool manifest & runnable stdio JSON-RPC 2.0 server generator (`--filter-tag`, `--exclude-method`, `--markdown` & native GitHub Action). | `npx @farryq/mcpgen --demo` |
 | **[🧮 tokencap](https://github.com/farryq/tokencap)** | Zero-dependency LLM context-window budget & truncation simulator — `prune` auto-trimmer, dark HTML report, system/tools/RAG/history breakdown & native GitHub Action. | `npx @farryq/tokencap --demo --window 12000` |
 | **[🚦 evalgate](https://github.com/farryq/evalgate)** | Zero-dependency declarative Go/No-Go release gate for AI Agent & LLM eval suites (`--junit`, dark `--html`, `--init-ci`, `--markdown` & native GitHub Action). | `npx @farryq/evalgate --demo --markdown` |
-| **[🃏 toolmock](https://github.com/farryq/toolmock)** | Zero-dependency local mock MCP stdio server runner — deterministic JSON-RPC 2.0 responses, `{{arg}}` interpolation, `--error-rate` chaos faults, `--strict-args` validation & `--log` JSONL recording. | `npx @farryq/toolmock init` |
+| **[🃏 toolmock](https://github.com/farryq/toolmock)** | Zero-dependency local mock MCP stdio server runner — deterministic JSON-RPC 2.0 responses, `{{arg}}` interpolation, `--error-rate` chaos faults, `--strict-args`, `--log` JSONL & native GitHub Action. | `npx @farryq/toolmock init` |
 | **[🔀 mcpdiff](https://github.com/farryq/mcpdiff)** | Zero-dependency MCP `tools/list` snapshot diff & breaking-change detector — nested array `items[]`, silent `DESCRIPTION_RUG_PULL` alerts, dark `--html`, Markdown/SARIF 2.1.0 & native GitHub Action. | `npx @farryq/mcpdiff a.json b.json` |
 | **[🪪 agentcard](https://github.com/farryq/agentcard)** | Zero-dependency A2A Agent Card (`agent.json`) validator, security linter & scaffolder — HTTPS/auth/MIME/SemVer/skill checks, dark `--html`, `--min-score`, Markdown/SARIF 2.1.0 & native GitHub Action. | `npx @farryq/agentcard --demo` |
 | **[📡 llmlog](https://github.com/farryq/llmlog)** | Zero-dependency local LLM API JSONL log analyzer — error rate, P50/P95/P99 latency, cache hit %, `--model`/`--only-errors` filters, `--max-cost-usd`, dark `--html` & native GitHub Action. | `npx @farryq/llmlog --demo` |
@@ -37,7 +37,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[📋 evalschema](https://github.com/farryq/evalschema)** | Zero-dependency JSONL eval dataset validator — required fields, unique IDs, enums, `--max-len`, `--out` & JSON syntax + native GitHub Action. | `npx @farryq/evalschema --demo` |
 | **[📦 promptpack](https://github.com/farryq/promptpack)** | Zero-dependency LLM prompt bundle compiler & SHA-256 checksum locker — deterministic JSON bundles, `--max-tokens`, `--format markdown` & `--check` CI drift gate. | `npx @farryq/promptpack --demo` |
 | **[🎚️ toolbudget](https://github.com/farryq/toolbudget)** | Zero-dependency MCP tool-count & schema token budget gate — `--top`, `--fail-on-bloated`, `--max-tools`/`--max-tokens` & native GitHub Action. | `npx @farryq/toolbudget --demo` |
-| **[💵 llmbudget](https://github.com/farryq/llmbudget)** | Zero-dependency LLM API spend estimator & CI budget gate — projects per-request, daily & monthly USD costs across 9 models with prompt-cache hit rates + native GitHub Action. | `npx @farryq/llmbudget --demo` |
+| **[💵 llmbudget](https://github.com/farryq/llmbudget)** | Zero-dependency LLM API spend estimator & CI budget gate — 9 models, prompt-cache hit rates, `--days`, dark `--html` dashboard & native GitHub Action. | `npx @farryq/llmbudget --demo` |
 | **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares dirs or `git ref..ref` (`CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json`, tool schemas) for token delta, cache-prefix reuse %, `--markdown` PR comments & USD impact. | `npx @farryq/contextdiff --demo` |
 | **[💰 agentcost](https://github.com/farryq/agentcost)** | Zero-dependency multi-model LLM router cost planner & monthly spend forecaster — `--recommend` auto-optimizer, cache-aware pricing, HTML dashboard & CI budget gates. | `npx @farryq/agentcost --demo` |
 | **[🔐 agentlock](https://github.com/farryq/agentlock)** | Zero-dependency AI Agent integrity lockfile CLI — pins SHA-256 hashes of `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas (`--allow-added`, `--markdown` & `--init-hook`). | `npx @farryq/agentlock --demo` |
