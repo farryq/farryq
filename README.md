@@ -10,9 +10,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 100 Open-Source Developer & Research CLIs
+### 103 Open-Source Developer & Research CLIs
 
-> **40,200+ monthly npm downloads · 97 `@farryq/*` npm packages · 97/97 native GitHub Composite Actions (`action.yml`, 100% coverage!) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
+> **40,200+ monthly npm downloads · 100 `@farryq/*` npm packages · 100/100 native GitHub Composite Actions (`action.yml`, 100% coverage!) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -55,6 +55,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🔗 evalmerge](https://github.com/farryq/evalmerge)** | Zero-dependency multi-shard JSONL eval dataset merger & ID collision resolver — `keep-first`/`keep-last`/`fail`, `_source` tagging, Markdown summary & native GitHub Action. | `npx @farryq/evalmerge --demo` |
 | **[🔒 promptlock](https://github.com/farryq/promptlock)** | Zero-dependency prompt-file integrity lockfile CLI — CRLF-normalized SHA-256 checksums & token counts in `prompt.lock.json` (`lock`/`check` drift gate) & native GitHub Action. | `npx @farryq/promptlock --help` |
 | **[📊 agentstat](https://github.com/farryq/agentstat)** | Zero-dependency AI Agent repository inventory & readiness scorecard (Repo **#100**!) — counts context files, `SKILL.md`, MCP servers, A2A cards, prompts, eval rows & Grade A–F score. | `npx @farryq/agentstat .` |
+| **[🔎 toolgrep](https://github.com/farryq/toolgrep)** | Zero-dependency MCP `tools/list` & A2A `agent.json` search CLI — query by keyword, param, `read-only`/`destructive` hints, `--fail-on-match` policy check & native GitHub Action. | `npx @farryq/toolgrep --demo` |
+| **[✂️ promptslice](https://github.com/farryq/promptslice)** | Zero-dependency LLM prompt XML section extractor & token budgeter — `--keep`/`--drop` `<rules>`/`<examples>`, per-section token stats & native GitHub Action. | `npx @farryq/promptslice --demo --drop examples` |
+| **[✅ evalpass](https://github.com/farryq/evalpass)** | Zero-dependency `pass@k` & `pass^k` reliability calculator (**npm #100 / Action #100**!) — unbiased estimator, flaky-case detection, CI gates & native GitHub Action. | `npx @farryq/evalpass --demo --k 3` |
 | **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares dirs or `git ref..ref` (`CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json`, tool schemas) for token delta, cache-prefix reuse %, `--markdown` PR comments & USD impact. | `npx @farryq/contextdiff --demo` |
 | **[💰 agentcost](https://github.com/farryq/agentcost)** | Zero-dependency multi-model LLM router cost planner & monthly spend forecaster — `--recommend` auto-optimizer, cache-aware pricing, HTML dashboard & CI budget gates. | `npx @farryq/agentcost --demo` |
 | **[🔐 agentlock](https://github.com/farryq/agentlock)** | Zero-dependency AI Agent integrity lockfile CLI — pins SHA-256 hashes of `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas (`--allow-added`, `--markdown` & `--init-hook`). | `npx @farryq/agentlock --demo` |
