@@ -10,9 +10,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 81 Open-Source Developer & Research CLIs
+### 82 Open-Source Developer & Research CLIs
 
-> **40,200+ monthly npm downloads · 78 `@farryq/*` npm packages · 39 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
+> **40,200+ monthly npm downloads · 79 `@farryq/*` npm packages · 40 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -35,7 +35,8 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🧱 chunkdiff](https://github.com/farryq/chunkdiff)** | Zero-dependency RAG chunking strategy comparator — chunk count, token stats, overlap overhead %, `--max-overhead`, `--out` & native GitHub Action. | `npx @farryq/chunkdiff --demo` |
 | **[🧹 evaldedupe](https://github.com/farryq/evaldedupe)** | Zero-dependency LLM/RAG dataset deduplicator & near-duplicate detector — exact, normalized & Jaccard similarity, `--format markdown` & native GitHub Action. | `npx @farryq/evaldedupe --demo --threshold 0.75` |
 | **[📋 evalschema](https://github.com/farryq/evalschema)** | Zero-dependency JSONL eval dataset validator — required fields, unique IDs, enums, `--max-len`, `--out` & JSON syntax + native GitHub Action. | `npx @farryq/evalschema --demo` |
-| **[📦 promptpack](https://github.com/farryq/promptpack)** | Zero-dependency LLM prompt bundle compiler & SHA-256 checksum locker — deterministic JSON bundles, token counts, variable manifests & `--check` CI drift gate. | `npx @farryq/promptpack --demo` |
+| **[📦 promptpack](https://github.com/farryq/promptpack)** | Zero-dependency LLM prompt bundle compiler & SHA-256 checksum locker — deterministic JSON bundles, `--max-tokens`, `--format markdown` & `--check` CI drift gate. | `npx @farryq/promptpack --demo` |
+| **[🎚️ toolbudget](https://github.com/farryq/toolbudget)** | Zero-dependency MCP tool-count & schema token budget gate — ranks heaviest tools, flags bloated descriptions, enforces `--max-tools`/`--max-tokens` & native GitHub Action. | `npx @farryq/toolbudget --demo` |
 | **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares dirs or `git ref..ref` (`CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json`, tool schemas) for token delta, cache-prefix reuse %, `--markdown` PR comments & USD impact. | `npx @farryq/contextdiff --demo` |
 | **[💰 agentcost](https://github.com/farryq/agentcost)** | Zero-dependency multi-model LLM router cost planner & monthly spend forecaster — `--recommend` auto-optimizer, cache-aware pricing, HTML dashboard & CI budget gates. | `npx @farryq/agentcost --demo` |
 | **[🔐 agentlock](https://github.com/farryq/agentlock)** | Zero-dependency AI Agent integrity lockfile CLI — pins SHA-256 hashes of `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas (`--allow-added`, `--markdown` & `--init-hook`). | `npx @farryq/agentlock --demo` |
