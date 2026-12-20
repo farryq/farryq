@@ -12,7 +12,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ### 83 Open-Source Developer & Research CLIs
 
-> **40,200+ monthly npm downloads · 80 `@farryq/*` npm packages · 42 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
+> **40,200+ monthly npm downloads · 80 `@farryq/*` npm packages · 80/80 native GitHub Composite Actions (`action.yml`, 100% coverage!) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
