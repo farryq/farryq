@@ -10,9 +10,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 72 Open-Source Developer & Research CLIs
+### 73 Open-Source Developer & Research CLIs
 
-> **40,200+ monthly npm downloads · 30 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
+> **40,200+ monthly npm downloads · 70 `@farryq/*` npm packages · 31 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -26,7 +26,8 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🔀 mcpdiff](https://github.com/farryq/mcpdiff)** | Zero-dependency MCP `tools/list` snapshot diff & breaking-change detector — nested array `items[]`, silent `DESCRIPTION_RUG_PULL` alerts, dark `--html`, Markdown/SARIF 2.1.0 & native GitHub Action. | `npx @farryq/mcpdiff a.json b.json` |
 | **[🪪 agentcard](https://github.com/farryq/agentcard)** | Zero-dependency A2A Agent Card (`agent.json`) validator, security linter & scaffolder — HTTPS/auth/MIME/SemVer/skill checks, dark `--html`, `--min-score`, Markdown/SARIF 2.1.0 & native GitHub Action. | `npx @farryq/agentcard --demo` |
 | **[📡 llmlog](https://github.com/farryq/llmlog)** | Zero-dependency local LLM API JSONL log analyzer — error rate, P50/P95/P99 latency, cache hit %, `--model`/`--only-errors` filters, `--max-cost-usd`, dark `--html` & native GitHub Action. | `npx @farryq/llmlog --demo` |
-| **[🎯 ragdiff](https://github.com/farryq/ragdiff)** | Zero-dependency RAG retrieval eval diff & regression gate — compares Recall@K, Precision@K, MRR & Hit@K across embedding/chunking/reranker changes, Markdown & native GitHub Action. | `npx @farryq/ragdiff --demo` |
+| **[🎯 ragdiff](https://github.com/farryq/ragdiff)** | Zero-dependency RAG retrieval eval diff & regression gate — Recall@K, Precision@K, MRR, NDCG@K & Hit@K across embedding/chunking/reranker changes, dark `--html`, Markdown & native GitHub Action. | `npx @farryq/ragdiff --demo` |
+| **[🔄 mcpsync](https://github.com/farryq/mcpsync)** | Zero-dependency cross-client MCP config converter & sync CLI — keep Claude Desktop, Cursor, VS Code (`.vscode/mcp.json`), Windsurf & Cline in sync from one `mcp.json` with `--check` CI drift gate. | `npx @farryq/mcpsync --demo` |
 | **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares dirs or `git ref..ref` (`CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json`, tool schemas) for token delta, cache-prefix reuse %, `--markdown` PR comments & USD impact. | `npx @farryq/contextdiff --demo` |
 | **[💰 agentcost](https://github.com/farryq/agentcost)** | Zero-dependency multi-model LLM router cost planner & monthly spend forecaster — `--recommend` auto-optimizer, cache-aware pricing, HTML dashboard & CI budget gates. | `npx @farryq/agentcost --demo` |
 | **[🔐 agentlock](https://github.com/farryq/agentlock)** | Zero-dependency AI Agent integrity lockfile CLI — pins SHA-256 hashes of `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas (`--allow-added`, `--markdown` & `--init-hook`). | `npx @farryq/agentlock --demo` |
