@@ -10,7 +10,7 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 64 Open-Source Developer & Research CLIs
+### 65 Open-Source Developer & Research CLIs
 
 > **37,400+ monthly npm downloads · 23 native GitHub Composite Actions (`action.yml`) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
@@ -18,7 +18,8 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | Project | What It Does | Quick Start |
 | :--- | :--- | :--- |
 | **[🛡️ agentguard](https://github.com/farryq/agentguard)** | 1-command AI Agent repo auditor & CI gatekeeper — scans MCP configs, `CLAUDE.md`/`AGENTS.md`/`SKILL.md`, prompts, tool schemas & eval coverage (0–100 Grade A–F, SARIF 2.1.0, `.agentguardignore`, `--init-ci`, `--init-hook`, HTML dashboard & native GitHub Action). | `npx @farryq/agentguard --demo` |
-| **[🧪 promptinj](https://github.com/farryq/promptinj)** | Zero-dependency OWASP LLM01 Prompt Injection red-team payload suite & system-prompt guardrail auditor — scores defense coverage 0–100 (A–F), exports JSONL payloads, emits Markdown/SARIF 2.1.0 & includes native GitHub Action. | `npx @farryq/promptinj --demo` |
+| **[🧪 promptinj](https://github.com/farryq/promptinj)** | Zero-dependency OWASP LLM01 Prompt Injection red-team payload suite & system-prompt guardrail auditor — `harden` auto-fixer, dark HTML report, JSONL payloads, Markdown/SARIF 2.1.0 & native GitHub Action. | `npx @farryq/promptinj --demo` |
+| **[🛠️ mcpgen](https://github.com/farryq/mcpgen)** | Zero-dependency OpenAPI 3.x JSON → MCP tool manifest & runnable stdio JSON-RPC 2.0 server generator (`AbortSignal.timeout` + `MCP_API_KEY` bearer auth). | `npx @farryq/mcpgen --demo` |
 | **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares dirs or `git ref..ref` (`CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json`, tool schemas) for token delta, cache-prefix reuse %, `--markdown` PR comments & USD impact. | `npx @farryq/contextdiff --demo` |
 | **[💰 agentcost](https://github.com/farryq/agentcost)** | Zero-dependency multi-model LLM router cost planner & monthly spend forecaster — `--recommend` auto-optimizer, cache-aware pricing, HTML dashboard & CI budget gates. | `npx @farryq/agentcost --demo` |
 | **[🔐 agentlock](https://github.com/farryq/agentlock)** | Zero-dependency AI Agent integrity lockfile CLI — pins SHA-256 hashes of `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas (`--allow-added`, `--markdown` & `--init-hook`). | `npx @farryq/agentlock --demo` |
