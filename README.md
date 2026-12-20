@@ -10,9 +10,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 93 Open-Source Developer & Research CLIs
+### 96 Open-Source Developer & Research CLIs
 
-> **40,200+ monthly npm downloads · 90 `@farryq/*` npm packages · 90/90 native GitHub Composite Actions (`action.yml`, 100% coverage!) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
+> **40,200+ monthly npm downloads · 93 `@farryq/*` npm packages · 93/93 native GitHub Composite Actions (`action.yml`, 100% coverage!) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -48,6 +48,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[🧩 promptmerge](https://github.com/farryq/promptmerge)** | Zero-dependency LLM prompt assembler & include resolver — inlines `{{include: path}}`/`{{> path}}`, detects cycles & missing partials, enforces `--max-tokens` & native GitHub Action. | `npx @farryq/promptmerge --demo` |
 | **[🔀 mcpmerge](https://github.com/farryq/mcpmerge)** | Zero-dependency multi-file MCP config (`mcp.json`) merger & conflict detector — deterministic precedence, secret-masked env conflict reports, unpinned `npx` alerts & native GitHub Action. | `npx @farryq/mcpmerge --demo` |
 | **[🏆 evalrank](https://github.com/farryq/evalrank)** | Zero-dependency pairwise LLM/Agent eval Elo ranker — win/loss/tie matrix, category leaderboards, head-to-head `--min-win-rate` CI gate & native GitHub Action. | `npx @farryq/evalrank --demo` |
+| **[🔬 llmdiff](https://github.com/farryq/llmdiff)** | Zero-dependency LLM response diff & structural evaluator — exact/normalized match, Jaccard similarity, length delta, JSON-validity regressions, `--min-similarity` & native GitHub Action. | `npx @farryq/llmdiff --demo` |
+| **[📖 mcpdoc](https://github.com/farryq/mcpdoc)** | Zero-dependency MCP `tools/list` & A2A `agent.json` Markdown doc generator — parameter tables, badges, `--check` CI drift gate & native GitHub Action. | `npx @farryq/mcpdoc --demo` |
+| **[✨ promptfmt](https://github.com/farryq/promptfmt)** | Zero-dependency LLM prompt formatter & XML-tag linter — normalizes CRLF/whitespace/blank lines, catches unclosed `<rules>`/`<context>` tags, `--check`/`--write` & native GitHub Action. | `npx @farryq/promptfmt --demo` |
 | **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares dirs or `git ref..ref` (`CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json`, tool schemas) for token delta, cache-prefix reuse %, `--markdown` PR comments & USD impact. | `npx @farryq/contextdiff --demo` |
 | **[💰 agentcost](https://github.com/farryq/agentcost)** | Zero-dependency multi-model LLM router cost planner & monthly spend forecaster — `--recommend` auto-optimizer, cache-aware pricing, HTML dashboard & CI budget gates. | `npx @farryq/agentcost --demo` |
 | **[🔐 agentlock](https://github.com/farryq/agentlock)** | Zero-dependency AI Agent integrity lockfile CLI — pins SHA-256 hashes of `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas (`--allow-added`, `--markdown` & `--init-hook`). | `npx @farryq/agentlock --demo` |
