@@ -10,9 +10,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 
 ---
 
-### 87 Open-Source Developer & Research CLIs
+### 90 Open-Source Developer & Research CLIs
 
-> **40,200+ monthly npm downloads · 84 `@farryq/*` npm packages · 84/84 native GitHub Composite Actions (`action.yml`, 100% coverage!) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
+> **40,200+ monthly npm downloads · 87 `@farryq/*` npm packages · 87/87 native GitHub Composite Actions (`action.yml`, 100% coverage!) · Start with one command**: `npx @farryq/repoguard .` or `npx @farryq/agentguard .`
 
 #### Flagship AI Agent & Repo Suite (`npm` / TypeScript)
 | Project | What It Does | Quick Start |
@@ -42,6 +42,9 @@ Zero backend · Single-command UX · SARIF 2.1.0 & Baseline PR Diffing · 100% o
 | **[💓 mcphealth](https://github.com/farryq/mcphealth)** | Zero-dependency live stdio MCP server health & contract probe — spawns any MCP server, checks `initialize` + `tools/list` latency, JSON-RPC 2.0 conformance, SLO gates & native GitHub Action. | `npx @farryq/mcphealth --cmd "npx -y @farryq/toolmock --demo"` |
 | **[📏 ctxbudget](https://github.com/farryq/ctxbudget)** | Zero-dependency AI context-file token budget gate for `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*.mdc` & `SKILL.md` (`--max-file-tokens`, `--max-total-tokens` & native GitHub Action). | `npx @farryq/ctxbudget --demo` |
 | **[🔀 a2adiff](https://github.com/farryq/a2adiff)** | Zero-dependency A2A Agent Card (`agent.json`) snapshot diff & breaking-change detector — removed skills, URL/auth changes, narrowed MIME modes, Markdown/SARIF 2.1.0 & native GitHub Action. | `npx @farryq/a2adiff --demo` |
+| **[💸 evalcost](https://github.com/farryq/evalcost)** | Zero-dependency LLM eval cost analyzer & CI regression gate — total spend, `$/pass`, cache hit %, P95 latency, `--baseline` deltas, `--price` overrides & native GitHub Action. | `npx @farryq/evalcost --demo` |
+| **[🧹 mcpfilter](https://github.com/farryq/mcpfilter)** | Zero-dependency MCP `tools/list` filter & schema budget slicer — `--profile readonly/safe/compact`, allow/deny globs, `--max-tokens`/`--max-tools` & native GitHub Action. | `npx @farryq/mcpfilter --demo --profile readonly` |
+| **[🔍 skilldiff](https://github.com/farryq/skilldiff)** | Zero-dependency AI Agent `SKILL.md` diff & security drift detector — frontmatter, `allowed-tools` expansion, removed sections, risky commands, token bloat, SARIF 2.1.0 & native GitHub Action. | `npx @farryq/skilldiff --demo` |
 | **[🧮 contextdiff](https://github.com/farryq/contextdiff)** | Zero-dependency AI Agent context bundle diff CLI — compares dirs or `git ref..ref` (`CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json`, tool schemas) for token delta, cache-prefix reuse %, `--markdown` PR comments & USD impact. | `npx @farryq/contextdiff --demo` |
 | **[💰 agentcost](https://github.com/farryq/agentcost)** | Zero-dependency multi-model LLM router cost planner & monthly spend forecaster — `--recommend` auto-optimizer, cache-aware pricing, HTML dashboard & CI budget gates. | `npx @farryq/agentcost --demo` |
 | **[🔐 agentlock](https://github.com/farryq/agentlock)** | Zero-dependency AI Agent integrity lockfile CLI — pins SHA-256 hashes of `CLAUDE.md`/`AGENTS.md`, prompts, `mcp.json` & tool schemas (`--allow-added`, `--markdown` & `--init-hook`). | `npx @farryq/agentlock --demo` |
